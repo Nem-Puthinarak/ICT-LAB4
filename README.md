@@ -91,12 +91,12 @@ Press `Ctrl+C` to quit — the robot is sent `STOP,0` on exit.
 <img width="2430" height="3440" alt="image" src="https://github.com/user-attachments/assets/e1fff0e0-8057-4fd7-aaf8-f52d865ffb28" />
 
 ## DEMO
+
 <p align="center">
   <a href="https://www.youtube.com/watch?v=J-yrOk-HdPg">
-    <img src="https://youtube.com" alt="Watch the video" width="600">
+    <img src="https://img.youtube.com/vi/J-yrOk-HdPg/hqdefault.jpg" alt="Watch the video" width="600">
   </a>
 </p>
-
 ## Settings
 
 | Setting | File | Default | Meaning |
