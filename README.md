@@ -4,17 +4,15 @@ Control a 4-motor robot car with hand signs. The Raspberry Pi reads your hand th
 using MediaPipe, turns the gesture into a command, and sends it to an ESP32 over USB serial.
 The ESP32 drives the motors. A live video view is streamed with Flask.
 
-![System architecture](docs/architecture.png)
-
 ## Gestures
 
 | Gesture | Command sent |
 |---|---|
-|  V sign | `FORWARD,70` |
-|  Fist | `BACKWARD,70` |
-|  Point left | `LEFT,70` |
-|  Point right | `RIGHT,70` |
-|  Open palm | `STOP,0` |
+| V sign | `FORWARD,70` |
+| Fist | `BACKWARD,70` |
+| Point left | `LEFT,70` |
+| Point right | `RIGHT,70` |
+| Open palm | `STOP,0` |
 | Unknown / no hand | `STOP,0` |
 
 - A gesture must be seen for **4 frames in a row** before it is used (`STABLE_FRAMES`).
@@ -88,15 +86,9 @@ python gesture_robot.py
 Open `http://<pi-ip>:5000` in a browser on the same Wi-Fi to see the live view.
 Press `Ctrl+C` to quit — the robot is sent `STOP,0` on exit.
 
-## How it works
-
-### Raspberry Pi — `gesture_robot.py`
+## Flowchart
 
 ![Gesture flowchart](docs/gesture_flowchart.png)
-
-### ESP32 — `esp32_motor.ino`
-
-![ESP32 flowchart](docs/esp32_flowchart.png)
 
 ## Settings
 
@@ -117,9 +109,7 @@ Press `Ctrl+C` to quit — the robot is sent `STOP,0` on exit.
 │   └── esp32_motor.ino
 ├── README.md
 └── docs/
-    ├── architecture.png
-    ├── gesture_flowchart.png
-    └── esp32_flowchart.png
+    └── gesture_flowchart.png
 ```
 
 ## Troubleshooting
