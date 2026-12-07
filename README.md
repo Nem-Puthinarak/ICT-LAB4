@@ -88,7 +88,8 @@ Press `Ctrl+C` to quit — the robot is sent `STOP,0` on exit.
 
 ## Flowchart
 
-![Gesture flowchart](docs/gesture_flowchart.png)
+<img width="2430" height="3440" alt="image" src="https://github.com/user-attachments/assets/e1fff0e0-8057-4fd7-aaf8-f52d865ffb28" />
+
 
 ## Settings
 
